@@ -2,14 +2,12 @@
 
 import type { IRoute } from '@/types/route';
 
-const BASE = '/spark/app/app_178wfrmwypz/runtime/api/v1/storage/object/bucket_aadkhuwbomsjo_static/static%2F';
-
 export const MOCK_ROUTES: IRoute[] = [
   {
     id: '1',
     title: '川西高原徒步穿越',
     subtitle: '横断山脉腹地，探寻最后的香巴拉',
-    coverImage: `${BASE}aadkht5d7mihi_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1526481280695-3c687fd55444?w=800&q=80',
     type: 'hiking',
     difficulty: 'moderate',
     duration: '5天4晚',
@@ -93,7 +91,7 @@ export const MOCK_ROUTES: IRoute[] = [
     id: '2',
     title: '梅里雪山朝圣之旅',
     subtitle: '卡瓦格博脚下的心灵洗礼',
-    coverImage: `${BASE}aadkhudbnjcci_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80',
     type: 'hiking',
     difficulty: 'hard',
     duration: '6天5晚',
@@ -177,7 +175,7 @@ export const MOCK_ROUTES: IRoute[] = [
     id: '3',
     title: '高黎贡山秘境穿越',
     subtitle: '生物多样性基因库的深度探索',
-    coverImage: `${BASE}aadkht5d7mihi_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80',
     type: 'hiking',
     difficulty: 'expert',
     duration: '7天6晚',
@@ -269,7 +267,7 @@ export const MOCK_ROUTES: IRoute[] = [
     id: '4',
     title: '怒江激流皮划艇挑战',
     subtitle: '中国最狂野的白水漂流体验',
-    coverImage: `${BASE}aadkht5d7migi_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80',
     type: 'kayaking',
     difficulty: 'expert',
     duration: '3天挑战',
@@ -329,7 +327,7 @@ export const MOCK_ROUTES: IRoute[] = [
     id: '5',
     title: '四姑娘山大峰攀登',
     subtitle: '人生第一座5000米雪山',
-    coverImage: `${BASE}aadkhui43i4ki_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1519681393798-0b40760a67af?w=800&q=80',
     type: 'climbing',
     difficulty: 'hard',
     duration: '3天2晚',

@@ -2,8 +2,6 @@
 
 import type { IEvent } from '@/types/event';
 
-const BASE_URL = '/spark/app/app_178wfrmwypz/runtime/api/v1/storage/object/bucket_aadkhuwbomsjo_static/static';
-
 export const MOCK_EVENTS: IEvent[] = [
   {
     id: 'evt-1',
@@ -11,7 +9,7 @@ export const MOCK_EVENTS: IEvent[] = [
     type: 'race',
     status: 'registration',
     difficulty: 'advanced',
-    coverImage: `${BASE_URL}%2Faadkht5d7mihi_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1519681393798-0b40760a67af?w=600&q=80',
     location: '四川·阿坝',
     dateRange: '2026-08-15 ~ 2026-08-17',
     price: 680,
@@ -56,7 +54,7 @@ export const MOCK_EVENTS: IEvent[] = [
     type: 'camp',
     status: 'upcoming',
     difficulty: 'intermediate',
-    coverImage: `${BASE_URL}%2Faadkhudbnjcci_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80',
     location: '云南·迪庆',
     dateRange: '2026-09-05 ~ 2026-09-07',
     price: 480,
@@ -101,7 +99,7 @@ export const MOCK_EVENTS: IEvent[] = [
     type: 'challenge',
     status: 'registration',
     difficulty: 'expert',
-    coverImage: `${BASE_URL}%2Faadkht5d7mifi_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&q=80',
     location: '云南·怒江',
     dateRange: '2026-07-20 ~ 2026-07-22',
     price: 1280,
@@ -148,7 +146,7 @@ export const MOCK_EVENTS: IEvent[] = [
     type: 'training',
     status: 'registration',
     difficulty: 'beginner',
-    coverImage: `${BASE_URL}%2Faadkhui43i4ki_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=600&q=80',
     location: '浙江·莫干山',
     dateRange: '2026-08-01 ~ 2026-08-03',
     price: 380,
@@ -191,7 +189,7 @@ export const MOCK_EVENTS: IEvent[] = [
     type: 'festival',
     status: 'ongoing',
     difficulty: 'intermediate',
-    coverImage: `${BASE_URL}%2Faadkhubuzgoei_ve_miaoda`,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     location: '青海·青海湖',
     dateRange: '2026-07-01 ~ 2026-07-07',
     price: 880,

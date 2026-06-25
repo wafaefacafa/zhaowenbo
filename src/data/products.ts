@@ -10,8 +10,6 @@ export const MOCK_PRODUCT_CATEGORIES: IProductCategory[] = [
   { id: 'shoes', name: '鞋靴', icon: 'Footprints', count: 1 },
 ];
 
-const BASE_URL = '/spark/app/app_178wfrmwypz/runtime/api/v1/storage/object/bucket_aadkhuwbomsjo_static/static';
-
 export const MOCK_PRODUCTS: IProduct[] = [
   {
     id: 'p1',
@@ -23,10 +21,10 @@ export const MOCK_PRODUCTS: IProduct[] = [
     rating: 4.8,
     reviewCount: 326,
     sales: 2156,
-    image: `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+    image: 'https://images.unsplash.com/photo-1551821733-b748fa185702?w=400&q=80',
     images: [
-      `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
-      `${BASE_URL}%2Faadkht5d7mihi_ve_miaoda`,
+      'https://images.unsplash.com/photo-1551821733-b748fa185702?w=400&q=80',
+      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=80',
     ],
     tags: ['热卖', '新品'],
     description: '专为多日徒步设计，65L大容量搭配人体工学背负系统，透气网背与可调节肩带确保长途舒适。防水面料应对多变天气。',
@@ -71,9 +69,9 @@ export const MOCK_PRODUCTS: IProduct[] = [
     rating: 4.6,
     reviewCount: 189,
     sales: 3421,
-    image: `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80',
     images: [
-      `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80',
     ],
     tags: ['轻量', '畅销'],
     description: '轻量化一日徒步背包，30L黄金容量，超轻面料仅重0.8kg。多仓分区设计，快速取物更方便。',
@@ -109,9 +107,9 @@ export const MOCK_PRODUCTS: IProduct[] = [
     rating: 4.9,
     reviewCount: 412,
     sales: 1876,
-    image: `${BASE_URL}%2Faadkhui43i4ki_ve_miaoda`,
+    image: 'https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=400&q=80',
     images: [
-      `${BASE_URL}%2Faadkhui43i4ki_ve_miaoda`,
+      'https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=400&q=80',
     ],
     tags: ['口碑', '推荐'],
     description: '双人三季帐篷，双层结构防风防雨。快搭设计3分钟完成搭建，内帐大面积网纱透气防虫。',
@@ -156,9 +154,9 @@ export const MOCK_PRODUCTS: IProduct[] = [
     rating: 4.7,
     reviewCount: 278,
     sales: 1234,
-    image: `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80',
     images: [
-      `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80',
     ],
     tags: ['专业', 'GTX'],
     description: 'GORE-TEX 三层压胶冲锋衣，全防水透气。可调节风帽兼容头盔，腋下拉链增强通风。',
@@ -194,9 +192,9 @@ export const MOCK_PRODUCTS: IProduct[] = [
     rating: 4.5,
     reviewCount: 156,
     sales: 2890,
-    image: `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80',
     images: [
-      `${BASE_URL}%2Faadkht5d7migi_ve_miaoda`,
+      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80',
     ],
     tags: ['畅销', '入门'],
     description: 'GORE-TEX 防水徒步鞋，Vibram 大底抓地力强劲。中帮设计保护脚踝，适合中长线徒步。',

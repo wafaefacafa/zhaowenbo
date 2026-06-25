@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Image } from '@/components/ui/image';
 
 const HERO_IMAGE =
-  '/spark/app/app_178wfrmwypz/runtime/api/v1/storage/object/bucket_aadkhuwbomsjo_static/static%2Faadkht5d7mifi_ve_miaoda';
+  'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1920&q=80';
 
 export default function HeroSection() {
   return (

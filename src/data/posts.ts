@@ -2,8 +2,6 @@
 
 import type { IPost } from '@/types/post';
 
-const COMMUNITY_IMAGE = '/spark/app/app_178wfrmwypz/runtime/api/v1/storage/object/bucket_aadkhuwbomsjo_static/static%2Faadkhubuzgoei_ve_miaoda';
-
 export const MOCK_POSTS: IPost[] = [
   {
     id: '1',
@@ -12,7 +10,7 @@ export const MOCK_POSTS: IPost[] = [
     category: '攻略',
     author: '山野行者',
     avatar: '',
-    coverImage: COMMUNITY_IMAGE,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     tags: ['徒步', '装备', '川西', '轻量化'],
     likes: 328,
     comments: [
@@ -31,7 +29,7 @@ export const MOCK_POSTS: IPost[] = [
     category: '测评',
     author: '装备控阿杰',
     avatar: '',
-    coverImage: COMMUNITY_IMAGE,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     tags: ['登山鞋', '测评', '装备对比'],
     likes: 512,
     comments: [
@@ -49,7 +47,7 @@ export const MOCK_POSTS: IPost[] = [
     category: '结伴',
     author: '雪山追梦人',
     avatar: '',
-    coverImage: COMMUNITY_IMAGE,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     tags: ['梅里雪山', '结伴', '端午', '高原徒步'],
     likes: 186,
     comments: [
@@ -69,7 +67,7 @@ export const MOCK_POSTS: IPost[] = [
     category: '问答',
     author: '城市逃离计划',
     avatar: '',
-    coverImage: COMMUNITY_IMAGE,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     tags: ['露营', '新手', '装备推荐'],
     likes: 95,
     comments: [
@@ -88,7 +86,7 @@ export const MOCK_POSTS: IPost[] = [
     category: '攻略',
     author: '极峰探险家',
     avatar: '',
-    coverImage: COMMUNITY_IMAGE,
+    coverImage: 'https://images.unsplash.com/photo-1497294815431-9365093b7331?w=600&q=80',
     tags: ['四姑娘山', '雪山攀登', '5000米', '纪实'],
     likes: 743,
     comments: [

@@ -32,12 +32,8 @@ jobs:
       - name: Build project
         run: npx vite build --outDir dist/client --emptyOutDir
 
-      - name: Upload build artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: build-output
-          path: dist/client/
-          retention-days: 3
+      - name: List built files
+        run: ls -la dist/client/
 
   deploy:
     needs: build
@@ -47,23 +43,24 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-        with:
-          persist-credentials: false
 
-      - name: Download build artifacts
-        uses: actions/download-artifact@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          name: build-output
-          path: dist/client
+          node-version: '20'
+          cache: 'npm'
 
-      - name: List deployed files
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build project
+        run: npx vite build --outDir dist/client --emptyOutDir
+
+      - name: Install gh-pages
+        run: npm install gh-pages --save-dev
+
+      - name: List built files
         run: ls -la dist/client/
 
       - name: Deploy to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          folder: dist/client
-          branch: gh-pages
-          token: ${{ secrets.GITHUB_TOKEN }}
-          clean: true
-          verbose: true
+        run: npx gh-pages -d dist/client -r https://${{ secrets.GITHUB_TOKEN }}@github.com/wafaefacafa/zhaowenbo.git

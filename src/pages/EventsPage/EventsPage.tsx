@@ -233,7 +233,7 @@ export default function EventsPage() {
                 <Calendar className="size-16 mx-auto text-muted-foreground/30" />
                 <p className="mt-4 text-muted-foreground text-lg">没有找到匹配的活动</p>
                 <Button
-                  variant="link"
+                  variant="ghost"
                   className="mt-2"
                   onClick={() => {
                     setTypeFilter('all');
